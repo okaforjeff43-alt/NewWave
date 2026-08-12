@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Assignment</title>
+
+    <style>
+
+body {
+    background-color: white;
+            position: relative;
+            height: 500px;
+}
+            
+        
+        .center-box {
+            background-color: blueviolet;
+            width: 180px;
+            height: 180px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+
+            text-align: center;
+            padding-top: 70px;
+            box-sizing: border-box;
+        }
+
+        .top-box {
+            background-color: limegreen;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+
+            width: 130px;
+            height: 60px;
+            text-align: center;
+        
+        }
+
+      .lef-top {
+          background-color: tomato;
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 120px;
+          height: 60px;
+          text-align: center;
+      }
+
+      .right-box{
+          background-color: turquoise;
+          position: absolute;
+          right: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 135px;
+          height: 60px;
+          text-align: center;
+      }
+
+      .bottom-box{
+          background-color: chocolate;
+          position: absolute;
+          bottom: 0;
+          left: 50%;
+          transform: translateX(-50%);
+        width: 120px;
+        height: 60px;
+        text-align: center;
+
+      }
+    
+      
+    </style>
+</head>
+<body>
+    
+    <div class="center box">
+       horizontal-tb<br>
+       right-to-left
+    </div>
+    
+
+    <div class="top box">
+        inset-before<br>
+        inset-block-start<br>
+        (top)
+    </div>
+
+    <div class="left-box">
+        inset-end<br>
+        inset-inline-end<br>
+        (left)
+    </div>
+
+    <div class="right-box">
+        inset-start<br>
+        inset-inline-start<br>
+        (right)
+    </div>
+
+    <div class="bottom-box">
+        inset-after<br>
+        inset-block-end<br>
+        (bottom)  
+    </div>
+
+
+</body>
+</html>

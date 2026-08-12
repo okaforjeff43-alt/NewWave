@@ -1,0 +1,76 @@
+body{
+    background-color: rgb(0, 195, 255);
+}
+
+.container{
+    height: 30vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+}
+
+.grid1{
+    background-color: brown;
+}
+
+.grid2{
+    background-color: darkgreen;
+}
+
+.grid3{
+    background-color: deeppink;
+}
+
+.container2{
+    height: 15vh;
+    width: 70%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+
+}
+.section1, .section2{
+    border: springgreen;
+    height: 100%;
+    display: grid;
+}
+.section1{
+    border:black solid 2px;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    
+
+}
+.section1 img{
+    width: 100%;
+    height: 100%;
+    }
+
+.section2{
+    border: violet solid 2px;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.monday{
+    background-color: orange;
+}
+
+.tuesday{
+    background-color: paleturquoise;
+}
+
+.wednesday{
+    background-color: rebeccapurple;
+}
+
+.orange{
+    background-color: saddlebrown;
+}
+
+.mango{
+    background-color: aqua;
+    background-size: cover;
+    background-position: center;
+}
